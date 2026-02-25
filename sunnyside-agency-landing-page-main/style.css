@@ -1,0 +1,124 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+   width: 1440px;
+}
+header{
+    background-image: url(images/desktop/image-header.jpg);
+    background-size: cover;
+    background-position: center;
+    height: 85vh;
+    width: 100%;
+}
+ul{
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;                       
+}
+a{
+    text-decoration: none;
+    color: black;
+}
+li{
+    list-style: none;
+}
+.navBar{
+    display: flex;
+    justify-content: space-between;
+    justify-content: baseline;
+    padding-top: 30px;
+}
+.one{
+    display: flex;
+    justify-content: space-between;
+}
+.egg{
+    margin: auto;
+}
+.container{
+    text-align: center;
+    margin-top: 10%;
+}
+.creative{
+    text-align: center;
+    margin-top: 7%;
+    color: white;
+    font-size: 30px;
+}
+.two{
+    display: flex;
+    justify-content: space-between;
+    height: 600px;
+}
+.glass{
+    height: 730px;
+
+}
+.cherries{
+    background-image: url(images/desktop/image-graphic-design.jpg);
+    height: 600px;
+    width: 75vh;
+    
+}
+.orange{
+    background-image: url(images/desktop/image-photography.jpg);
+     height: 600px;
+    width: 75vh;
+}
+.three{
+    display: flex;
+}
+.text{
+    text-align: center;
+    margin-top: 400px;
+}
+.four{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    margin: 100px 0;
+   justify-content: space-between;
+   
+}
+.four img{
+    border-radius: 50%;
+}
+.client{
+    text-align: center;
+    margin-top: 60px;
+}
+.pictures{
+display: flex;
+
+}
+.pictures img{
+    width: 358px;
+    height: 360px;
+}
+footer{
+    background-color: hsl(167, 34%, 41%) ;
+    height: 200px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+}
+.socials{
+    display: flex;
+    justify-content: center;
+ gap: 2%;
+}
+.foot{
+    display: flex;
+    justify-content: center;
+    color: hsl(167, 40%, 24%) ;
+}
+.links{
+    display: flex;
+    justify-content: center;
+    gap: 5%;
+}
+.links a{
+color:  hsl(167, 40%, 24%);
+}
